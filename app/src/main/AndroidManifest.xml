@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Internet izni yok: liste yalnizca telefonda durur -->
+    <application android:label="@string/app_name" android:icon="@drawable/ic_launcher" android:theme="@style/App" android:allowBackup="true">
+        <activity android:name=".MainActivity" android:exported="true" android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".AddActivity" android:exported="false" android:theme="@style/AddDialog" android:taskAffinity="" android:excludeFromRecents="true" android:windowSoftInputMode="stateVisible|adjustResize" />
+        <receiver android:name=".TodoWidget" android:exported="true">
+            <intent-filter><action android:name="android.appwidget.action.APPWIDGET_UPDATE" /></intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/todo_widget" />
+        </receiver>
+        <receiver android:name=".DoneReceiver" android:exported="false" />
+        <service android:name=".TodoListService" android:exported="true" android:permission="android.permission.BIND_REMOTEVIEWS" />
+    </application>
+</manifest>

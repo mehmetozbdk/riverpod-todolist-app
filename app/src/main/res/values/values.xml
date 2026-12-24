@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Yapılacaklar</string>
+    <string name="add">Ekle</string>
+    <string name="hint">Ne yapılacak?</string>
+    <string name="empty">Liste boş</string>
+    <string name="undo">Geri al</string>
+    <string name="pin">Ana ekrana ekle</string>
+    <string name="pin_help">Ana ekranda boş bir yere basılı tut, Widget\'lar bölümünden Yapılacaklar\'ı seç.</string>
+    <string name="done">Tamamlandı: %1$s</string>
+    <color name="ground">#F20B1621</color>
+    <color name="page">#0B1621</color>
+    <color name="field">#1B2C3B</color>
+    <color name="ink">#F4F7FA</color>
+    <color name="soft">#A9B8C6</color>
+    <color name="gold">#F2B632</color>
+    <color name="on_gold">#1C1503</color>
+    <style name="App" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/page</item>
+        <item name="android:statusBarColor">@color/page</item>
+        <item name="android:navigationBarColor">@color/page</item>
+        <item name="android:colorAccent">@color/gold</item>
+    </style>
+    <style name="AddDialog" parent="@android:style/Theme.Material.Dialog.NoActionBar">
+        <item name="android:windowBackground">@drawable/panel</item>
+        <item name="android:colorAccent">@color/gold</item>
+    </style>
+</resources>
